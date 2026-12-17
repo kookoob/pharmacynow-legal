@@ -193,7 +193,7 @@
       </nav>
 
       <section data-lang="ko">
-        <p class="meta">최종 업데이트: 2026-04-17</p>
+        <p class="meta">최종 업데이트: 2026-12-18</p>
 
         <div class="info-card">
           <dl>
@@ -214,32 +214,18 @@
           <li><strong>약국 리뷰</strong>: 별점(친절·설명·대기), 코멘트 텍스트</li>
           <li><strong>리뷰 신고 이력</strong>: 신고 사유, 신고 일시</li>
           <li><strong>영업정보 오류 신고</strong>: 신고 유형, 메모</li>
+          <li><strong>문의</strong>: 앱에서 보낸 문의의 제목, 내용, 회신 이메일, 기기 ID, 앱 버전, 운영체제 (접수일부터 1년 후 자동 삭제)</li>
           <li><strong>복약 공유 스냅샷</strong>: "가족과 공유"로 생성한 30일짜리 링크 데이터</li>
           <li><strong>익명 디바이스 ID(해시)</strong>: 위 데이터에 연결된 식별자</li>
         </ul>
-        <p class="meta">※ 위치 정보, 처방전 사진, 복약 알림 설정 등은 처음부터 서버에 전송되지 않으며 기기에만 저장됩니다. 앱을 삭제하거나 앱 내 "전체 삭제"로 즉시 파기됩니다.</p>
+        <p class="meta">※ 처방전 사진, 복약 기록, 복약 알림 설정, 즐겨찾기, 방문 기록은 기기에만 저장되며 앱을 삭제하면 함께 파기됩니다. 위치는 근처 약국 조회에 쓰이지만 서버에 저장하지 않습니다(<a href="../">개인정보처리방침</a> 1항).</p>
 
         <h2>2. 삭제 요청 방법</h2>
 
-        <h3>방법 1: 앱 내에서 직접 삭제 (가장 빠름)</h3>
-        <div class="step">
-          <strong>STEP 1</strong>
-          약국나우 앱 실행 → 하단 <em>설정</em> 탭으로 이동
-        </div>
-        <div class="step">
-          <strong>STEP 2</strong>
-          <em>"내가 작성한 리뷰"</em> 또는 <em>"내가 신고한 항목"</em> 선택
-        </div>
-        <div class="step">
-          <strong>STEP 3</strong>
-          개별 항목 우측 <em>"삭제"</em> 버튼 → 즉시 서버에서 영구 삭제
-        </div>
-        <div class="step">
-          <strong>전체 삭제</strong>
-          설정 → <em>"내 데이터 전체 삭제"</em> → 본 기기에서 작성한 모든 서버 데이터 일괄 삭제
-        </div>
+        <h3>기기에 저장된 정보</h3>
+        <p>앱 <em>설정</em>에서 방문 기록, 최근 검색어, 즐겨찾기를 지울 수 있습니다. 앱을 삭제하면 기기에 저장된 모든 정보가 지워집니다.</p>
 
-        <h3>방법 2: 이메일로 삭제 요청</h3>
+        <h3>서버에 저장된 정보: 이메일로 요청</h3>
         <p>아래 양식으로 <a href="mailto:pharmacynow.kr@gmail.com?subject=%5B%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD%5D%20%EC%95%BD%EA%B5%AD%EB%82%98%EC%9A%B0">pharmacynow.kr@gmail.com</a>으로 보내주세요.</p>
         <ol>
           <li><strong>제목</strong>: [데이터 삭제 요청] 약국나우</li>
@@ -250,7 +236,7 @@
                 <ul>
                   <li>리뷰 작성한 약국 이름·주소</li>
                   <li>리뷰 작성 대략적인 날짜</li>
-                  <li>또는 앱 설정 화면에 표시된 "내 디바이스 ID" 끝자리 8자</li>
+                  <li>문의를 보낸 대략적인 날짜와 제목</li>
                 </ul>
               </li>
               <li>삭제 범위: 일부 / 전체</li>
@@ -280,6 +266,11 @@
               <td>—</td>
             </tr>
             <tr>
+              <td>문의</td>
+              <td>즉시 영구 삭제 (운영자에게 전달된 알림 메시지 포함)</td>
+              <td>—</td>
+            </tr>
+            <tr>
               <td>복약 공유 스냅샷</td>
               <td>즉시 영구 삭제</td>
               <td>—</td>
@@ -304,7 +295,7 @@
       </section>
 
       <section data-lang="en" class="hidden">
-        <p class="meta">Last updated: 2026-04-17</p>
+        <p class="meta">Last updated: 2026-12-18</p>
 
         <div class="info-card">
           <dl>
@@ -325,32 +316,18 @@
           <li><strong>Pharmacy reviews</strong>: ratings (friendliness, explanation, wait) and comment text</li>
           <li><strong>Review reports</strong>: report reason and timestamp</li>
           <li><strong>Data error reports</strong>: report kind and note</li>
+          <li><strong>Inquiries</strong>: subject, message, reply email, device ID, app version, and operating system of inquiries sent from the app (deleted automatically one year after receipt)</li>
           <li><strong>Medication share snapshots</strong>: 30-day shared links created via "Share with family"</li>
           <li><strong>Anonymous device hash</strong>: the identifier linking the above data</li>
         </ul>
-        <p class="meta">Note: Location, prescription photos, and medication reminder settings are never sent to our servers in the first place — they live only on your device and are erased when you uninstall the app or use "Delete all" in settings.</p>
+        <p class="meta">Note: Prescription photos, medication records and reminders, favorites, and visit history are stored only on your device and are erased when you uninstall the app. Location is used to look up nearby pharmacies but is not stored on our server (see section 1 of the <a href="../">Privacy Policy</a>).</p>
 
         <h2>2. How to Request Deletion</h2>
 
-        <h3>Option 1: In-app deletion (fastest)</h3>
-        <div class="step">
-          <strong>STEP 1</strong>
-          Open PharmacyNow → bottom <em>Settings</em> tab
-        </div>
-        <div class="step">
-          <strong>STEP 2</strong>
-          Tap <em>"My Reviews"</em> or <em>"My Reports"</em>
-        </div>
-        <div class="step">
-          <strong>STEP 3</strong>
-          Tap <em>"Delete"</em> next to each item — permanently removed from the server
-        </div>
-        <div class="step">
-          <strong>Delete all</strong>
-          Settings → <em>"Delete all my data"</em> erases every server-side record created from this device at once
-        </div>
+        <h3>Data on your device</h3>
+        <p>You can clear visit history, recent searches, and favorites in the app's <em>Settings</em>. Uninstalling the app erases everything stored on your device.</p>
 
-        <h3>Option 2: Request by email</h3>
+        <h3>Data on our server: request by email</h3>
         <p>Email <a href="mailto:pharmacynow.kr@gmail.com?subject=%5BData%20Deletion%20Request%5D%20PharmacyNow">pharmacynow.kr@gmail.com</a> with the following:</p>
         <ol>
           <li><strong>Subject</strong>: [Data Deletion Request] PharmacyNow</li>
@@ -361,7 +338,7 @@
                 <ul>
                   <li>Pharmacy name/address you reviewed</li>
                   <li>Approximate date of the review</li>
-                  <li>Or the last 8 characters of the "My Device ID" shown in app settings</li>
+                  <li>Approximate date and subject of an inquiry you sent</li>
                 </ul>
               </li>
               <li>Scope: partial / all</li>
@@ -388,6 +365,11 @@
             <tr>
               <td>Review/error report records</td>
               <td>Immediately and permanently deleted</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Inquiries</td>
+              <td>Immediately and permanently deleted (including notifications forwarded to the operator)</td>
               <td>—</td>
             </tr>
             <tr>
