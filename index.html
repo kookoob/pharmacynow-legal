@@ -136,7 +136,7 @@
       </nav>
 
       <section data-lang="ko">
-        <p class="meta">최종 업데이트: 2026-12-20</p>
+        <p class="meta">최종 업데이트: 2026-12-23</p>
         <p>
           약국나우(이하 "본 앱")는 사용자의 개인정보를 중요시하며, 「개인정보 보호법」을
           준수합니다. 본 개인정보처리방침은 본 앱이 어떠한 정보를 수집하고, 어떤 목적으로
@@ -177,6 +177,15 @@
           <li>약국 정보 수정 요청: 요청 유형·메모 (기기 ID는 저장하지 않습니다)</li>
           <li>문의하기: 제목, 문의 내용, 회신 이메일(선택), 무작위로 만든 기기 ID, 앱 버전, 운영체제 종류</li>
           <li>가족 공유: "가족과 공유"를 사용할 때만 표시 이름, 약 이름, 복용 시간, 최근 7일 복용 기록 (사진·메모 제외). 30일 후 자동 삭제</li>
+        </ul>
+
+        <h3>앱 업데이트 통계 (Capgo로 전송)</h3>
+        <ul>
+          <li>
+            무작위로 만든 기기 ID(앱을 다시 설치해도 유지될 수 있음), 앱 식별자, 운영체제 종류와
+            버전, 앱·업데이트 버전, 앱 화면 전환과 업데이트 처리 결과, 발생 시각
+          </li>
+          <li>위치, 검색어, 복약·건강 정보는 포함하지 않습니다.</li>
         </ul>
 
         <h3>로컬 저장 정보 (기기에만)</h3>
@@ -230,6 +239,13 @@
             지역에 따라 광고 동의 선택이 필요한 경우 앱 「설정 &gt; 광고 개인정보 설정」에서
             변경할 수 있습니다.
           </li>
+          <li>
+            <strong>Capgo (앱 업데이트 도구)</strong> — 앱에 포함된 업데이트 도구가 앱을 열거나
+            벗어날 때, 업데이트를 받거나 적용할 때 1항의 앱 업데이트 통계를 Capgo 서버로 전송합니다.
+            통신 과정에서 IP 주소도 전달됩니다. 업데이트 파일은 Capgo가 아닌 본 앱의
+            서버(Supabase)에서 받습니다. Capgo 개인정보처리방침:
+            <a href="https://capgo.app/privacy/">https://capgo.app/privacy/</a>
+          </li>
         </ul>
 
         <h2>4. 개인정보의 국외 이전</h2>
@@ -248,6 +264,14 @@
           <li>
             <strong>Google LLC (미국)</strong> — 3항의 광고 표시 과정에서 전송되는 정보 / 광고를
             표시할 때 / 광고 제공·측정·부정 클릭 방지 / Google 방침에 따름
+          </li>
+          <li>
+            <strong>Digital Shift OÜ (Capgo 운영사, 에스토니아 / 서버: 영국·미국 등)</strong> — 이전
+            항목: 1항의 앱 업데이트 통계와 IP 주소 / 이전 시기·방법: 앱 사용 및 업데이트 시 암호화
+            통신(HTTPS)으로 전송 / 목적: 업데이트 동작 상태 집계 / 보유 기간: Capgo의 기준에 따름 /
+            문의: <a href="mailto:support@capgo.app">support@capgo.app</a><br />
+            현재 앱에는 이 전송만 끄는 기능이 없습니다. 원하지 않으면 앱을 삭제해 이후 전송을 중단할
+            수 있습니다. 다음 앱 버전에서 이 전송을 중단할 예정입니다.
           </li>
         </ul>
         <p>
@@ -307,7 +331,7 @@
       </section>
 
       <section data-lang="en" class="hidden">
-        <p class="meta">Last updated: 2026-12-20</p>
+        <p class="meta">Last updated: 2026-12-23</p>
         <p>
           PharmacyNow ("the App") respects your privacy and complies with the Korean Personal
           Information Protection Act. This Privacy Policy explains what information is
@@ -348,6 +372,16 @@
           <li>Pharmacy correction requests: type and note (no device ID is stored)</li>
           <li>Inquiries: subject, message, reply email (optional), a random device ID, app version, and operating system</li>
           <li>Family sharing: only when you use "Share with family" — display name, drug names, dose times, and the last 7 days of records (no photos or notes); deleted automatically after 30 days</li>
+        </ul>
+
+        <h3>App update statistics (sent to Capgo)</h3>
+        <ul>
+          <li>
+            A randomly generated device ID (may persist after reinstalling), app identifier,
+            operating system and version, app and update versions, app open/background events and
+            update results, and time
+          </li>
+          <li>Location, searches, and medication or health information are not included.</li>
         </ul>
 
         <h3>On-device data (never leaves your device)</h3>
@@ -402,6 +436,13 @@
             Where an ad consent choice is required in your region, you can change it in the app
             under "Settings &gt; Ad privacy settings".
           </li>
+          <li>
+            <strong>Capgo (app update tool)</strong> — the update tool in the App sends the app
+            update statistics in section 1 to Capgo's servers when you open or leave the App and
+            when an update is downloaded or applied. Your IP address is also transmitted as part of
+            the connection. Update files come from our own server (Supabase), not Capgo. Privacy
+            policy: <a href="https://capgo.app/privacy/">https://capgo.app/privacy/</a>
+          </li>
         </ul>
 
         <h2>4. International Transfers</h2>
@@ -421,6 +462,15 @@
             <strong>Google LLC (United States)</strong> — information sent when showing ads as described
             in section 3 / when ads are shown / ad delivery, measurement, and fraud prevention /
             per Google's policy
+          </li>
+          <li>
+            <strong>Digital Shift OÜ (operator of Capgo, Estonia / servers in the United Kingdom,
+            the United States, and other countries)</strong> — items: the app update statistics in
+            section 1 and IP address / when and how: over HTTPS while you use or update the App /
+            purpose: measuring update status / retention: per Capgo's policy / contact:
+            <a href="mailto:support@capgo.app">support@capgo.app</a><br />
+            The App currently has no setting to turn off only this transfer. You can stop further
+            transfers by deleting the App. We plan to stop this transfer in the next app version.
           </li>
         </ul>
         <p>
