@@ -136,7 +136,7 @@
       </nav>
 
       <section data-lang="ko">
-        <p class="meta">최종 업데이트: 2026-12-23</p>
+        <p class="meta">최종 업데이트: 2026-12-26</p>
         <p>
           약국나우(이하 "본 앱")는 사용자의 개인정보를 중요시하며, 「개인정보 보호법」을
           준수합니다. 본 개인정보처리방침은 본 앱이 어떠한 정보를 수집하고, 어떤 목적으로
@@ -179,14 +179,21 @@
           <li>가족 공유: "가족과 공유"를 사용할 때만 표시 이름, 약 이름, 복용 시간, 최근 7일 복용 기록 (사진·메모 제외). 30일 후 자동 삭제</li>
         </ul>
 
-        <h3>앱 업데이트 통계 (Capgo로 전송)</h3>
+        <h3>앱 업데이트 통계 (Capgo)</h3>
+        <p>
+          iOS용 약국나우는 1.1.7부터 앱 업데이트 통계를 Capgo로 보내지 않습니다. App Store에서 설치한 앱의 버전이 1.1.3 이하라면 다음 정보를 계속 보냅니다.
+        </p>
         <ul>
-          <li>
-            무작위로 만든 기기 ID(앱을 다시 설치해도 유지될 수 있음), 앱 식별자, 운영체제 종류와
-            버전, 앱·업데이트 버전, 앱 화면 전환과 업데이트 처리 결과, 발생 시각
-          </li>
-          <li>위치, 검색어, 복약·건강 정보는 포함하지 않습니다.</li>
+          <li>무작위로 만든 기기 ID와 앱 식별자</li>
+          <li>운영체제 종류와 버전, 앱 버전과 빌드 번호, 앱 내 업데이트와 업데이트 도구의 버전</li>
+          <li>정식 배포용 앱인지 여부와 시뮬레이터 사용 여부</li>
+          <li>앱을 열거나 다시 화면에 띄운 기록, 앱이 백그라운드로 전환된 기록과 각 동작의 발생 시각</li>
+          <li>업데이트 다운로드·적용 상태와 결과, 각 동작의 발생 시각</li>
         </ul>
+        <p>
+          이 통계에는 위치, 검색어, 복약·건강 정보가 포함되지 않습니다. 업데이트 도구는 기기 ID를 iOS 키체인에 저장합니다. 이 ID는 앱을 삭제하고 다시 설치해도 기기에
+          남을 수 있습니다.
+        </p>
 
         <h3>로컬 저장 정보 (기기에만)</h3>
         <ul>
@@ -240,11 +247,13 @@
             변경할 수 있습니다.
           </li>
           <li>
-            <strong>Capgo (앱 업데이트 도구)</strong> — 앱에 포함된 업데이트 도구가 앱을 열거나
-            벗어날 때, 업데이트를 받거나 적용할 때 1항의 앱 업데이트 통계를 Capgo 서버로 전송합니다.
-            통신 과정에서 IP 주소도 전달됩니다. 업데이트 파일은 Capgo가 아닌 본 앱의
-            서버(Supabase)에서 받습니다. Capgo 개인정보처리방침:
-            <a href="https://capgo.app/privacy/">https://capgo.app/privacy/</a>
+            <strong>Capgo (앱 업데이트 도구)</strong> — iOS용 약국나우 1.1.7부터는 1항의 앱 업데이트 통계를 Capgo로 보내지 않습니다. 1.1.3
+            이하에서는 이 통계를 Capgo 서버로 계속 보냅니다. 앱을 열거나 다시 화면에 띄울 때, 앱이 백그라운드로 전환될 때, 앱 내 업데이트를 받거나 적용할 때 전송하며, 이때
+            IP 주소도 Capgo에 전달됩니다.
+            <p>
+              약국나우는 앱 내 업데이트 파일을 자체 서버(Supabase)에서 제공합니다. <a href="https://capgo.app/privacy/">Capgo
+              개인정보처리방침</a>
+            </p>
           </li>
         </ul>
 
@@ -266,12 +275,21 @@
             표시할 때 / 광고 제공·측정·부정 클릭 방지 / Google 방침에 따름
           </li>
           <li>
-            <strong>Digital Shift OÜ (Capgo 운영사, 에스토니아 / 서버: 영국·미국 등)</strong> — 이전
-            항목: 1항의 앱 업데이트 통계와 IP 주소 / 이전 시기·방법: 앱 사용 및 업데이트 시 암호화
-            통신(HTTPS)으로 전송 / 목적: 업데이트 동작 상태 집계 / 보유 기간: Capgo의 기준에 따름 /
-            문의: <a href="mailto:support@capgo.app">support@capgo.app</a><br />
-            현재 앱에는 이 전송만 끄는 기능이 없습니다. 원하지 않으면 앱을 삭제해 이후 전송을 중단할
-            수 있습니다. 다음 앱 버전에서 이 전송을 중단할 예정입니다.
+            <strong>Digital Shift OÜ (Capgo 운영사, 에스토니아 / 서버는 영국·미국 등)</strong>
+            <p>
+              iOS용 약국나우 1.1.7부터는 아래 정보를 Capgo로 이전하지 않습니다. 1.1.3 이하에서는 다음과 같은 국외 이전이 계속됩니다.
+            </p>
+            <ul>
+              <li><strong>이전 항목</strong> — 1항의 앱 업데이트 통계와 IP 주소</li>
+              <li><strong>시기와 방법</strong> — 3항에 설명된 앱 사용 및 업데이트 과정에서 암호화 통신(HTTPS)으로 전송</li>
+              <li><strong>목적</strong> — 업데이트 동작 상태 집계</li>
+              <li><strong>보유 기간</strong> — Capgo의 보관 기준이 적용됩니다. Capgo가 약국나우에서 이미 받은 정보를 저장하는지, 저장한다면 얼마나 보관하는지는 확인되지 않았습니다.</li>
+              <li><strong>문의</strong> — <a href="mailto:support@capgo.app">support@capgo.app</a></li>
+            </ul>
+            <p>
+              1.1.3 이하에서는 이 전송만 따로 끌 수 없습니다. 이후 전송을 멈추려면 App Store에서 약국나우를 1.1.7 이상으로 업데이트하거나 앱을 삭제해 주세요. 앱
+              안에서 받는 업데이트(1.1.4~1.1.6 등)만으로는 전송이 멈추지 않습니다.
+            </p>
           </li>
         </ul>
         <p>
@@ -331,7 +349,7 @@
       </section>
 
       <section data-lang="en" class="hidden">
-        <p class="meta">Last updated: 2026-12-23</p>
+        <p class="meta">Last updated: 2026-12-26</p>
         <p>
           PharmacyNow ("the App") respects your privacy and complies with the Korean Personal
           Information Protection Act. This Privacy Policy explains what information is
@@ -374,15 +392,24 @@
           <li>Family sharing: only when you use "Share with family" — display name, drug names, dose times, and the last 7 days of records (no photos or notes); deleted automatically after 30 days</li>
         </ul>
 
-        <h3>App update statistics (sent to Capgo)</h3>
+        <h3>App update statistics (Capgo)</h3>
+        <p>
+          Starting with version 1.1.7, PharmacyNow for iOS no longer sends app update statistics to Capgo.
+          If the version you installed from the App Store is 1.1.3 or earlier, the App still sends the
+          following information to Capgo.
+        </p>
         <ul>
-          <li>
-            A randomly generated device ID (may persist after reinstalling), app identifier,
-            operating system and version, app and update versions, app open/background events and
-            update results, and time
-          </li>
-          <li>Location, searches, and medication or health information are not included.</li>
+          <li>A randomly generated device ID and the app identifier</li>
+          <li>The operating system and its version, the app version and build number, and the versions of the in-app update and the update tool</li>
+          <li>Whether the App is a production build and whether it is running in a simulator</li>
+          <li>The times you open the App, return to it, or move it to the background</li>
+          <li>The progress and results of update downloads and installations, with a timestamp for each event</li>
         </ul>
+        <p>
+          These statistics do not include your location, search terms, or medication or health
+          information. The update tool stores the device ID in the iOS Keychain. The ID may remain on your
+          device even after you delete and reinstall the App.
+        </p>
 
         <h3>On-device data (never leaves your device)</h3>
         <ul>
@@ -437,11 +464,15 @@
             under "Settings &gt; Ad privacy settings".
           </li>
           <li>
-            <strong>Capgo (app update tool)</strong> — the update tool in the App sends the app
-            update statistics in section 1 to Capgo's servers when you open or leave the App and
-            when an update is downloaded or applied. Your IP address is also transmitted as part of
-            the connection. Update files come from our own server (Supabase), not Capgo. Privacy
-            policy: <a href="https://capgo.app/privacy/">https://capgo.app/privacy/</a>
+            <strong>Capgo (app update tool)</strong> — Starting with version 1.1.7, PharmacyNow for iOS no
+            longer sends the app update statistics described in section 1 to Capgo. Versions 1.1.3 and
+            earlier still send these statistics to Capgo’s servers. This happens when you open or return to
+            the App, when it moves to the background, and when it downloads or applies an in-app update.
+            Capgo also receives your IP address through this connection.
+            <p>
+              PharmacyNow provides in-app update files through its own server (Supabase). <a
+              href="https://capgo.app/privacy/">Capgo’s Privacy Policy</a>
+            </p>
           </li>
         </ul>
 
@@ -464,13 +495,25 @@
             per Google's policy
           </li>
           <li>
-            <strong>Digital Shift OÜ (operator of Capgo, Estonia / servers in the United Kingdom,
-            the United States, and other countries)</strong> — items: the app update statistics in
-            section 1 and IP address / when and how: over HTTPS while you use or update the App /
-            purpose: measuring update status / retention: per Capgo's policy / contact:
-            <a href="mailto:support@capgo.app">support@capgo.app</a><br />
-            The App currently has no setting to turn off only this transfer. You can stop further
-            transfers by deleting the App. We plan to stop this transfer in the next app version.
+            <strong>Digital Shift OÜ (operator of Capgo, Estonia, with servers in the United Kingdom, the
+            United States, and other countries)</strong>
+            <p>
+              Starting with version 1.1.7, PharmacyNow for iOS no longer transfers the information below to
+              Capgo. If you still use version 1.1.3 or earlier, the following international transfer
+              continues.
+            </p>
+            <ul>
+              <li><strong>Information transferred</strong> — The app update statistics described in section 1 and your IP address</li>
+              <li><strong>When and how</strong> — Over an encrypted connection (HTTPS) when you use or update the App as described in section 3</li>
+              <li><strong>Purpose</strong> — To track the progress and results of app updates</li>
+              <li><strong>Retention</strong> — Capgo’s retention policy applies. We have not confirmed whether Capgo stores information it has already received from PharmacyNow or, if so, how long it keeps that information.</li>
+              <li><strong>Contact</strong> — <a href="mailto:support@capgo.app">support@capgo.app</a></li>
+            </ul>
+            <p>
+              Versions 1.1.3 and earlier have no separate setting to turn off this transfer. To stop future
+              transfers, update PharmacyNow to version 1.1.7 or later through the App Store or delete the App.
+              In-app updates alone, including versions 1.1.4 through 1.1.6, do not stop this transfer.
+            </p>
           </li>
         </ul>
         <p>
